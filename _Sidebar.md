@@ -1,5 +1,5 @@
 # 규칙
-- [Git 사용 규칙](#)
+- [Git 사용 규칙](https://github.com/TEAM-SUITS/Suits/wiki/Git-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 - [코딩 컨벤션](#)
 - [회의 진행 방식](#)
 
