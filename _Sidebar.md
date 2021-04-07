@@ -1,3 +1,6 @@
+# 홈
+- [바로가기](https://github.com/TEAM-SUITS/Suits/wiki)
+
 # 규칙
 - [Git 사용 규칙](https://github.com/TEAM-SUITS/Suits/wiki/Git-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 - [코딩 컨벤션](#)
