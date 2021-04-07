@@ -1,3 +1,9 @@
+# [Issue]
+- 템플릿 사용
+- 라벨 사용 방법
+
+  <img src="https://user-images.githubusercontent.com/54733637/113898074-7d0a8800-9806-11eb-914a-511a8577faba.png" alt="라벨 사용 방법" width="400px" />
+
 # [commit prefix]
 - `feat:` a new feature for the user, not a new feature for a build script
 - `fix:` bug fix for the user, not a fix to a build scripts
