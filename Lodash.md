@@ -8,19 +8,26 @@
 
 ## 사용 방법
 1. 작업 중인 디렉토리에 설치하기 ([NPM](https://www.npmjs.com/package/lodash))
-  ```bash
-  npm i lodash
-  ```
+    ```bash
+    npm i lodash
+    ```
 
 2. Lodash를 사용할 js파일에 `_` import 해오기
-  ```js
-  import _ from "lodash";
-  ```
+    ```js
+    import _ from "lodash";
+    ```
 
-3. `_.debounce()`의 첫 번째 인자로 디바운스를 적용할 함수를 전달하고, 두 번째 인자로는 기준 시간(ms)을 숫자 값으로 전달 ([공식 문서](https://lodash.com/docs#debounce))
-  ```js
-  _.debounce(func, [wait=0])
-  ```
+3. `_.throttle()`의 첫 번째 인자로 디바운스를 적용할 함수를 전달하고, 두 번째 인자로는 기준 시간(ms)을 숫자 값으로 전달 ([공식 문서](https://lodash.com/docs#throttle))
+    ```js
+    _.throttle(func, [wait=0])
+    ```
+
+    - 이때 주의할 점! 첫 번째 인자로 **함수 호출문을 전달하는 게 아니라**, 그냥 함수를 전달해야 됨.
+
+4. `addEventListener`의 두 번째 인자로, 앞서 `_.throttle()`로 감쌌던 함수를 전달
+    ```js
+    window.addEventListener('resize', _.throttle(detectionViewport, 500));
+    ```
 
 ## 참고
 - [PROGRAMMING ETC, [JS Lodash 튜토리얼]](https://choiseokwon.tistory.com/221?category=203299)
