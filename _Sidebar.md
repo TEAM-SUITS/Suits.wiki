@@ -7,7 +7,7 @@
 - [회의 진행 방식](https://github.com/TEAM-SUITS/Suits/wiki/%ED%9A%8C%EC%9D%98-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 
 # 프로젝트
-- [백로그](#)
+- [백로그](https://docs.google.com/spreadsheets/d/1vjvrs9BWHIYqL9ctb5HB5-98uxZ1dUmoRqp91WJap2Y/edit?usp=sharing)
 - [디자인](https://www.notion.so/UX-UI-Design-69790271396940628fc999b49c4bcc5c)
 - [사용 기술 스택](#)
 
