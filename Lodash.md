@@ -26,8 +26,20 @@
 
 4. `addEventListener`의 두 번째 인자로, 앞서 `_.throttle()`로 감쌌던 함수를 전달
     ```js
-    window.addEventListener('resize', _.throttle(detectionViewport, 500));
+    const throttledDetection = _.throttle(detectionViewport, 500);
+
+    window.addEventListener('resize', throttledDetection);
+
+    return () => { // clean up function
+      window.removeEventListener('resize', throttledDetection);
+    }
     ```
+
+    - 이때 주의할 점! `removeEventListener`의 두 번째 인자에는 `addEventListener`의 두 번째 인자와 동일한 함수가 들어가야 이벤트가 정상적으로 제거된다. 만약 `const throttledDetection = _.throttle(detectionViewport, 500);`로 지정하고 `addEventListener`와 `removeEventListener`의 두 번째 인자로 `throttledDetection`를 전해주는 게 아니라, `addEventListener`와 `removeEventListener` 각각에 `_.throttle(detectionViewport, 500)`를 냅다 전달해버리면 각각 **다른 함수 객체를 전달하는 꼴**이므로 이벤트가 제거되지 않는다.
+
+    - 이벤트가 제대로 제거되지 않으면 아래와 같은 Warning을 만날 수 있다.
+
+      <img src="https://user-images.githubusercontent.com/54733637/114045756-3cbd0f80-98c3-11eb-9bbc-2175f43a06a2.png" alt="warning screenshot" width="400px" />
 
 ## 참고
 - [PROGRAMMING ETC, [JS Lodash 튜토리얼]](https://choiseokwon.tistory.com/221?category=203299)
