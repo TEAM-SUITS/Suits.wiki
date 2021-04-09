@@ -4,7 +4,7 @@
 # 규칙
 - [Git 사용 규칙](https://github.com/TEAM-SUITS/Suits/wiki/Git-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 - [코딩 컨벤션](#)
-- [회의 진행 방식](#)
+- [회의 진행 방식](https://github.com/TEAM-SUITS/Suits/wiki/%ED%9A%8C%EC%9D%98-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 
 # 프로젝트
 - [백로그](#)
