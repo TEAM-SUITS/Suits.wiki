@@ -26,6 +26,14 @@
 
 - **Node.js** : 자바스크립트를 브라우저가 아닌 환경에서도 사용할 수 있도록 하는, V8 기반의 자바스크립트 런타임
 
+- **Mongoose** : Node.js와 MongoDB를 위한 ODM(Object Data Mapping) library
+
+  - Mongoose의 장점 : **스키마(Schema)** → 몽구스는 사용자가 작성한 스키마를 기준으로, 데이터를 DB에 넣기 전에 검사를 먼저 하게 됨. 스키마에 어긋나는 데이터가 있을 경우 에러를 발생시킴. (SQL의 테이블과 비슷한 역할!)
+
+  - 스키마를 설정할 때 인덱스를 걸어둘 수도 있으며 기본값도 설정해줄 수 있음.
+
+  - 보통 하나의 파일에 하나의 스키마를 작성함.
+
 ___
 ## 참고
 - [YouTube freeCodeCamp.org, "Learn the MERN Stack - Full Tutorial (MongoDB, Express, React, Node.js)"](https://youtu.be/7CqJlxBYj-M)
@@ -33,3 +41,5 @@ ___
 - [개발자를 꿈꾸는 프로그래머, "RDB, RDBMS 란?"](https://jwprogramming.tistory.com/52)
 - [Suwoni블로그, "05. MongoDB(몽고디비) Study - 데이터 읽기 (find)"](https://cionman.tistory.com/48)
 - [velog madpotato1713, "[JAVASCRIPT] express란?"](https://velog.io/@madpotato1713/JAVASCRIPT-express%EB%9E%80)
+- [Poiemaweb, "Node.js(express)와 MongoDB 연동 RESTful API - Mongoose"](https://poiemaweb.com/mongoose)
+- [ZeroCho Blog, "(MongoDB) Mongoose(몽구스) 스키마(Schema)"](https://www.zerocho.com/category/MongoDB/post/59a1870210b942001853e250)
