@@ -12,7 +12,7 @@
 
 |WEEK01|WEEK02|WEEK03|WEEK04|
 |------|---|---|---|
-|[04/07 - 04/09](https://github.com/TEAM-SUITS/Suits/wiki/%5B21-04-07%5D-WEEK01-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[04/12 - 04/16](#)|[04/19 - 04/23](#)|[04/26 - 04/30](#)|
+|[04/07 - 04/09](https://github.com/TEAM-SUITS/Suits/wiki/%5B21-04-07%5D-WEEK01-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[04/12 - 04/16](https://github.com/TEAM-SUITS/Suits/wiki/%5B21-04-07%5D-WEEK01-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[04/19 - 04/23](#)|[04/26 - 04/30](#)|
 
 ### Daily Scrum
 - 매일 오전 스크럼 회의 내용 기록
