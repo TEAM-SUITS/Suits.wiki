@@ -7,9 +7,9 @@
 - [회의 진행 방식](https://github.com/TEAM-SUITS/Suits/wiki/%ED%9A%8C%EC%9D%98-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 
 # 프로젝트
-- [백로그](https://docs.google.com/spreadsheets/d/1vjvrs9BWHIYqL9ctb5HB5-98uxZ1dUmoRqp91WJap2Y/edit?usp=sharing)
-- [디자인](https://www.notion.so/UX-UI-Design-69790271396940628fc999b49c4bcc5c)
-- [사용 기술 스택](#)
+- [백로그(Google Sheets)](https://docs.google.com/spreadsheets/d/1vjvrs9BWHIYqL9ctb5HB5-98uxZ1dUmoRqp91WJap2Y/edit?usp=sharing)
+- [디자인(Notion)](https://www.notion.so/UX-UI-Design-69790271396940628fc999b49c4bcc5c)
+- [사용 기술 스택](https://github.com/TEAM-SUITS/Suits/wiki/%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 # 스터디
 - [MERN Stack](https://github.com/TEAM-SUITS/Suits/wiki/MERN-Stack)
