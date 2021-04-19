@@ -15,6 +15,7 @@
 # 스터디
 - [MERN Stack](https://github.com/TEAM-SUITS/Suits/wiki/MERN-Stack)
 - [JS Lodash](https://github.com/TEAM-SUITS/Suits/wiki/Lodash)
+- [Redux Thunk](https://github.com/TEAM-SUITS/Suits/wiki/Redux-Thunk)
 
 # 회의록
 - [스프린트 계획 회의](https://github.com/TEAM-SUITS/Suits/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
